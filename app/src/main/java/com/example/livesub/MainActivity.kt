@@ -52,7 +52,7 @@ class MainActivity : Activity() {
 
         root.addView(Button(this).apply {
             text = "开始字幕"
-            setOnClickListener { onStart() }
+            setOnClickListener { startCapture() }
         })
 
         root.addView(Button(this).apply {
@@ -71,7 +71,7 @@ class MainActivity : Activity() {
         setContentView(root)
     }
 
-    private fun onStart() {
+private fun startCapture() {
         val key = keyInput.text.toString().trim()
         if (key.isEmpty()) {
             Toast.makeText(this, "请先填写 API Key", Toast.LENGTH_SHORT).show()
